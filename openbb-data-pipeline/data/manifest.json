@@ -1,8 +1,8 @@
 {
   "provider": "openbb_yfinance_fetcher_with_snapshot_signals",
-  "generated_at": "2026-12-25T02:35:46Z",
+  "generated_at": "2026-12-26T02:21:21Z",
   "start_date": "2020-01-02",
-  "end_date": "2026-12-25",
+  "end_date": "2026-12-26",
   "field": "adjusted_close",
   "matrix_rows": 1755,
   "first_price_date": "2020-01-02",
