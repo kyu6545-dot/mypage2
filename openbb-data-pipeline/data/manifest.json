@@ -1,12 +1,12 @@
 {
   "provider": "openbb_yfinance_fetcher_with_snapshot_signals",
-  "generated_at": "2026-12-29T04:14:21Z",
+  "generated_at": "2026-12-30T02:42:56Z",
   "start_date": "2020-01-02",
-  "end_date": "2026-12-29",
+  "end_date": "2026-12-30",
   "field": "adjusted_close",
-  "matrix_rows": 1756,
+  "matrix_rows": 1757,
   "first_price_date": "2020-01-02",
-  "last_price_date": "2026-12-28",
+  "last_price_date": "2026-12-29",
   "ticker_count": 64,
   "success_count": 64,
   "error_count": 0,
@@ -77,12 +77,12 @@
     "VST"
   ],
   "failed_tickers": [],
-  "forward_signal_rows": 10943,
-  "market_regime_rows": 181,
+  "forward_signal_rows": 11007,
+  "market_regime_rows": 182,
   "forward_signal_error_count": 0,
   "market_regime_error_count": 0,
   "forward_signal_failed_tickers": [],
   "market_regime_failed_inputs": [],
-  "forward_signal_snapshot_date": "2026-12-28",
-  "market_regime_snapshot_date": "2026-12-28"
+  "forward_signal_snapshot_date": "2026-12-29",
+  "market_regime_snapshot_date": "2026-12-29"
 }
